@@ -1,0 +1,132 @@
+Build a production-ready SaaS web application similar to Linktree called “Move2Bio”.
+
+IMPORTANT:
+- Generate the actual frontend UI pages completely.
+- Create a modern responsive interface online, not just descriptions.
+- Include all frontend components and styling.
+- Generate complete API documentation.
+- Document all API endpoints with:
+  - method
+  - URL
+  - request body
+  - validation rules
+  - authentication requirements
+  - expected JSON response
+  - error responses
+  - status codes
+
+Tech Stack:
+- Laravel 12 API backend
+- React + Tailwind frontend
+- MySQL database
+- Laravel Sanctum authentication
+- RESTful API architecture
+
+Frontend Requirements:
+Build the FULL frontend including:
+- Landing page
+- Features page
+- Pricing page
+- Login page
+- Register page
+- Forgot password page
+- User dashboard
+- Public bio profile page
+- Admin dashboard
+
+Design Requirements:
+- Premium modern UI
+- Similar quality to Linktree, Bento, and Linear
+- Mobile-first responsive design
+- Smooth animations
+- Rounded cards
+- Beautiful typography
+- Dark/light mode
+- Reusable components
+- Fast loading
+- SEO optimized
+
+Dashboard Features:
+- Add/edit/delete links
+- Drag-and-drop link sorting
+- Analytics charts
+- Theme customization
+- Profile customization
+- Social links
+- Profile image upload
+- QR code generation
+- Link click tracking
+
+
+API Documentation Requirements:
+Document ALL endpoints clearly.
+
+Example format:
+
+POST /api/auth/register
+
+Request:
+{
+  "name": "John Doe",
+  "email": "john@example.com",
+  "password": "password"
+}
+
+Success Response (201):
+{
+  "success": true,
+  "message": "Account created successfully",
+  "data": {
+    "user": {},
+    "token": ""
+  }
+}
+
+Validation Error (422):
+{
+  "success": false,
+  "errors": {
+    "email": ["The email has already been taken."]
+  }
+}
+
+Document:
+- Auth endpoints
+- User endpoints
+- Link management endpoints
+- Analytics endpoints
+- Theme endpoints
+- Admin endpoints
+- Subscription/payment endpoints
+
+Architecture Requirements:
+- Use clean code principles
+- Service-based architecture
+- Reusable React components
+- API versioning
+- Proper folder structure
+- Secure authentication flow
+- Queue-ready architecture
+- Redis caching support
+
+Additional Features:
+- Paystack integration
+- Stripe integration
+- Multi-tenant ready structure
+- Custom domains
+- Premium themes
+- Bio analytics
+- Verified badges
+- Scheduled links
+
+Generate:
+1. Full frontend code
+2. Full backend API code
+3. API documentation
+4. Database schema
+5. Deployment instructions
+6. Environment setup
+7. Seeders and demo data
+8. Production-ready folder structure
+
+The final result should feel like a real startup-ready SaaS product that can compete with Linktree.
